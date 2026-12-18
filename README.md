@@ -32,6 +32,14 @@ When something goes missing in Bangladesh, the owner and the finder usually have
 
 Lostly is a team project by **Group 6**.
 
+
+## How it works
+
+<p align="center">
+  <img src="screenshots/how-it-works.gif" width="100%" alt="Animated 3D walkthrough: Rana leaves his wallet at a bus stop and reports it lost, Mitu finds it and reports it found, Lostly scores the match, Rana sends a claim and they chat, then they meet at a tea stall and the report is resolved.">
+  <br><sub>Lost report → found report → automatic match → claim and private chat → reunited and resolved.</sub>
+</p>
+
 ---
 
 ## Features
