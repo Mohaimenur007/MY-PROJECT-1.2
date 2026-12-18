@@ -331,7 +331,7 @@ Built by **Group 6**.
 
 ## License
 
-No license has been chosen yet, so all rights are reserved by default. To let others reuse the code, add a `LICENSE` file; [MIT](https://choosealicense.com/licenses/mit/) is a common choice for student projects.
+**All rights reserved.** © 2026 Mohaimenur Rahman Mahin. You are welcome to view this repository, but you need my written permission to copy, download for reuse, modify or share any part of it. To ask, email [mohaimenurrahmanmahin6883@gmail.com](mailto:mohaimenurrahmanmahin6883@gmail.com). See [LICENSE](LICENSE) for the full terms.
 
 ## Acknowledgements
 
